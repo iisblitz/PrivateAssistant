@@ -1,0 +1,6 @@
+{
+  "appId": "app.dailytracker",
+  "appName": "Daily Tracker",
+  "webDir": "www",
+  "plugins": { "SystemBars": { "insetsHandling": "css" } }
+}
